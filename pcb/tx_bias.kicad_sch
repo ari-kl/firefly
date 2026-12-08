@@ -2442,7 +2442,7 @@
 		(uuid "ff83fd95-ea26-48f6-b323-93cb11ab875d")
 	)
 	(hierarchical_label "LD_K"
-		(shape input)
+		(shape passive)
 		(at 104.14 63.5 90)
 		(effects
 			(font
@@ -2656,7 +2656,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "39k"
+		(property "Value" "47k"
 			(at 54.61 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,7 +2700,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23153"
+		(property "LCSC" "C25819 "
 			(at 52.07 58.42 0)
 			(hide yes)
 			(show_name no)

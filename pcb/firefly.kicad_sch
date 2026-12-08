@@ -5,15 +5,81 @@
 	(uuid "c49dacdb-2c31-43ab-8810-fb4433d5b725")
 	(paper "A4")
 	(lib_symbols)
+	(junction
+		(at 64.77 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6d9f335-3e3b-4ba0-aaf3-7d483f5ba328")
+	)
 	(wire
 		(pts
-			(xy 54.61 102.87) (xy 69.85 102.87)
+			(xy 60.96 107.95) (xy 60.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171e57ba-8f03-4574-8150-fffb7db63e11")
+	)
+	(wire
+		(pts
+			(xy 54.61 107.95) (xy 60.96 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a52ef6b-6595-4dec-9ad0-963f430a518a")
+	)
+	(wire
+		(pts
+			(xy 64.77 124.46) (xy 55.88 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32be3f3a-da87-4c7d-ad7f-bd640917ef26")
+	)
+	(wire
+		(pts
+			(xy 64.77 102.87) (xy 69.85 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651674fa-eeef-4524-a973-8e3a19229ad8")
+	)
+	(wire
+		(pts
+			(xy 64.77 102.87) (xy 64.77 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90bbba41-771f-473a-b751-1f3b6c076ba7")
+	)
+	(wire
+		(pts
+			(xy 54.61 102.87) (xy 64.77 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "98880d23-3ed8-4d8c-b70f-0edb8f40b42f")
+	)
+	(wire
+		(pts
+			(xy 55.88 128.27) (xy 60.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0835581-a196-41ad-a0bd-911d5b430c73")
 	)
 	(sheet
 		(at 204.47 39.37)
@@ -99,7 +165,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LD_K" input
+		(pin "LD_K" passive
 			(at 54.61 102.87 0)
 			(uuid "07906c20-384c-4878-b1f4-6af908510dc6")
 			(effects
@@ -240,8 +306,8 @@
 		)
 	)
 	(sheet
-		(at 104.14 105.41)
-		(size 12.7 3.81)
+		(at 31.75 121.92)
+		(size 24.13 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -255,7 +321,7 @@
 		)
 		(uuid "b17a97d2-1932-4a74-8f31-478c5d374911")
 		(property "Sheetname" "TX Modulation"
-			(at 104.14 104.6984 0)
+			(at 31.75 121.2084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -266,7 +332,7 @@
 			)
 		)
 		(property "Sheetfile" "tx_mod.kicad_sch"
-			(at 104.14 109.8046 0)
+			(at 32.004 136.652 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -274,6 +340,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LD_K" passive
+			(at 55.88 124.46 0)
+			(uuid "1bb0490d-577f-4727-aff9-0a5dbe007956")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DATA_IN" input
+			(at 55.88 132.08 0)
+			(uuid "eb3b1a27-46d6-4a5a-a4f2-b3cadcc5d89a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LASER_EN_N" input
+			(at 55.88 128.27 0)
+			(uuid "c2a5c664-f3b1-4513-8863-e292af1771e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -285,7 +381,7 @@
 		)
 	)
 	(sheet
-		(at 123.19 97.79)
+		(at 132.08 102.87)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -301,7 +397,7 @@
 		)
 		(uuid "b203af7d-7252-4d66-803d-2fb62e936750")
 		(property "Sheetname" "RX TIA"
-			(at 123.19 97.0784 0)
+			(at 132.08 102.1584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -312,7 +408,7 @@
 			)
 		)
 		(property "Sheetfile" "rx_tia.kicad_sch"
-			(at 123.19 102.1846 0)
+			(at 132.08 107.2646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
