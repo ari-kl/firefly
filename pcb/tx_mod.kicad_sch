@@ -2107,6 +2107,16 @@
 		(uuid "6b2d0d2c-bdd5-4cf7-b2c4-bb634a818927")
 	)
 	(label "MOD_SET"
+		(at 85.09 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e302846-3b3d-4901-a523-729cba92d5b3")
+	)
+	(label "MOD_SET"
 		(at 85.09 57.15 180)
 		(effects
 			(font
@@ -2135,16 +2145,6 @@
 			(justify left bottom)
 		)
 		(uuid "d7613472-d2dc-4356-8cfd-86bd416d0e7d")
-	)
-	(label "MOD_SET"
-		(at 85.09 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec52146a-fc11-4a22-ac3b-fead6775817f")
 	)
 	(label "TAIL"
 		(at 115.57 45.72 0)
@@ -2190,84 +2190,6 @@
 		(uuid "b5d29220-0b79-4d10-8a78-81b9747158ac")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 85.09 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0526a4d4-4ecc-4d26-b17e-0388cec38e81")
-		(property "Reference" "#PWR043"
-			(at 85.09 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 85.09 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "68d04d0b-5583-48c4-b565-92955d6ce22b")
-		)
-		(instances
-			(project "firefly"
-				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/b17a97d2-1932-4a74-8f31-478c5d374911"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 48.26 76.2 0)
 		(unit 1)
@@ -2301,7 +2223,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.2252 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4277,6 +4199,84 @@
 			(project "firefly"
 				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/b17a97d2-1932-4a74-8f31-478c5d374911"
 					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbc98e73-55f4-47a4-a56c-a8af83f68f77")
+		(property "Reference" "#PWR043"
+			(at 85.09 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5ae2287-ecc8-497c-af7e-0e9c7736b335")
+		)
+		(instances
+			(project "firefly"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/b17a97d2-1932-4a74-8f31-478c5d374911"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
