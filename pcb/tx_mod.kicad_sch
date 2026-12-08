@@ -1860,6 +1860,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Pulled up in TX Bias sheet\n"
+		(exclude_from_sim no)
+		(at 68.072 95.504 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "67082815-430b-4f06-9bd9-fae30ed4282d")
+	)
 	(text "DATA_IN = 0 V -> 1.47 V\nDATA_IN = 3.3 V -> 1.83 V"
 		(exclude_from_sim no)
 		(at 78.994 29.464 0)
